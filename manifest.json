@@ -1,0 +1,42 @@
+{
+  "name": "Ocenění nemovitostí zdarma",
+  "short_name": "Ocenění zdarma",
+  "description": "Profesionální ocenění nemovitostí zdarma. Rychle, spolehlivě a nezávazně.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "cs",
+  "categories": ["business", "finance", "productivity"],
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshot-desktop.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide"
+    },
+    {
+      "src": "/screenshot-mobile.png", 
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Získat ocenění",
+      "short_name": "Ocenění",
+      "description": "Rychlé ocenění nemovitosti",
+      "url": "/#appraiser-form-section"
+    }
+  ]
+}
